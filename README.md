@@ -1,4 +1,4 @@
-<a href=https://arxiv.org/abs/2412.15058><img src="https://img.shields.io/badge/arxiv-2312.07381-orange?logo=arxiv&logoColor=white"/></a>
+<a href=https://arxiv.org/abs/2412.15058><img src="https://img.shields.io/badge/arxiv-2412.15058-orange?logo=arxiv&logoColor=white"/></a>
 <a href=https://github.com/dalcalab/SlicerMultiverSeg><img src="https://img.shields.io/badge/3D Slicer Extension-SlicerMultiverSeg-blue"/></a>
 
 
